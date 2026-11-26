@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Interview Preparation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h2>AI interview preparation</h2>
+        <div>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Practice</a>
+        </div>
+        
+    </nav>
+
+    <section class="hero">
+        <h1>Prepare for your dream job</h1>
+        <p>Improve your interview skills with AI-Powered paractice.</p>
+        <button id="startBtn">Start interview</button>
+
+    </section>
+
+<!-- interview setup section -->
+    <section id="interviewSetup">
+        <h2>Choose Your Interview Role</h2>
+        <p>Select the role you want to practice.</p>
+        <select name="" id="role">
+            <option value="">Select a Role</option>
+            <option value="Java Developer">Java Developer</option>
+            <option value="Python Developer">Python Developer</option>
+            <option value="frontend Developer">Frontend Developer</option>
+        </select>
+        <br><br>
+    
+    <button id="continueBtn">Continue</button>
+    <p id="message"></p>
+     </section>
+     <!-- interview Quetions Section -->
+<section id="questionSection">
+    <h2 id="roleTitle">Interview Questions</h2>
+    <h3 id="questionNumber"></h3>
+    <p id="questionText"></p>
+    <textarea name="" id="answer" placeholder="Type your answer here..." rows="5"></textarea>
+    <br>
+    <br>
+    <button id="submitBtn">Submit Answer</button>
+    <button id="nextBtn">Next Questions</button>
+    <p id="answerMessage"></p>
+</section>
+
+<!-- Evaluation Result -->
+ <div id="resultSection">
+    <h2>Answer Evaluation</h2>
+    <h3 id="score"></h3>
+    <h3>Correct Answer</h3>
+    <p id="correctAnswer"></p>
+    <h3>Explanation</h3>
+    <p  id="explanation"></p>
+    <h3>Feedback</h3>
+    <p id="feedback"></p>
+ </div>
+
+     <!-- interview category -->
+<section class="categories">
+<h2>Choose your Interview</h2>
+
+<div class="cards">
+    <div class="card">
+        <h3>Java Devoloper</h3>
+        <p>Practice java interview quetions.</p>
+    </div>
+
+    <div class="card">
+        <h3>Python Developer</h3>
+        <p>Improve your Python Knowledge.</p>
+    </div>
+
+    <div class="card">
+        <h3>Frontend Developer</h3>
+        <p>Practice HTML,CSS and JavaScript.</p>
+    </div>
+</div>
+</section>
+<!-- JavaScript file -->
+ <script src="script.js"></script>
+
+</body>
+</html>
