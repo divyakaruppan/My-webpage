@@ -11,16 +11,17 @@ body{
 }
 /* navigation */
 nav{
-    background-color: #172554;
-    color: white;
+    background-color:#172554;
+    color:white;
     padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
+
 nav a{
-    color: rgba(247, 249, 250, 0.952);
-    text-decoration: none;
+    color: rgba(64, 25, 206, 0.952);
+    text-decoration: underline;
      margin-left: 20px;
 }
 /* Home section */
@@ -142,3 +143,4 @@ button:hover{
     color: #172554;
     margin-bottom: 15px;
 }
+
